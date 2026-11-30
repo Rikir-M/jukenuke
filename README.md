@@ -81,8 +81,7 @@ folder, then `npm ci --omit=dev` and `npm start`. The ignored `data/` folder sta
 on the player. Never copy Windows `node_modules/` to Android.
 
 For manual transfers, copy `server.js`, `package.json`, `package-lock.json`,
-`src/` and `public/`, then install dependencies on the phone. The standalone
-animation experiments and Python helper are not required by the app.
+`src/` and `public/`, then install dependencies on the phone.
 
 ## Project layout
 
