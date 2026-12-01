@@ -4,6 +4,14 @@ A Bluetooth jukebox. One device (the "player" — a spare phone or a PC) runs
 this server and plays music through its speaker; everyone else opens the page
 in their browser, queues songs from YouTube, and reacts to what's playing.
 
+## Themes
+
+Choose **Classic**, **Studio**, or **Tape Radio** using the interface buttons in the header.
+
+| Classic | Studio | Tape Radio |
+| --- | --- | --- |
+| ![Classic theme with a comic-style turntable](docs/classic.webp) | ![Studio theme with album artwork beside the track details](docs/studio.webp) | ![Tape Radio theme with a cassette deck and paper setlist](docs/tape-radio.webp) |
+
 ## Quick start
 
 You need **Node.js 20+**, plus **mpv** and **yt-dlp** installed and on your
